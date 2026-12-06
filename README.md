@@ -30,6 +30,7 @@ whoami:
   name: "Sujal Mallick"
   role: "Software Engineering Student"
   focus: ["AI & ML", "Systems", "Full-Stack Dev"]
+  coding_agents: ["Claude", "Antigravity"]
   currently_building: "AI Agents, GPU Swarms & Dokuha"
   portfolio: "https://sujalmallick.me"
   fun_fact: "I'd rather debug a race condition than do small talk"
@@ -40,6 +41,7 @@ whoami:
 I'm a **Software Engineering student** who loves building fast systems, intelligent agents, and practical software end-to-end.
 
 - ⚡ Building GPU-accelerated simulations, AI agents, and full-stack web & mobile apps
+- 🤖 Crafting workflows & shipping faster with AI coding agents (**Claude**, **Antigravity**)
 - 🧠 Exploring systems programming, deep learning, and efficient computation
 - 🛠️ Shipping real open-source projects across Python, C++, TypeScript, and Kotlin
 
@@ -49,10 +51,15 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Coding Agents
 
 <p align="center">
   <img src="./assets/tech-stack-labeled.svg" alt="Tech Stack Logos with Labels" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
 </p>
 
 <div align="center">

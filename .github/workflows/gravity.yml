@@ -25,6 +25,7 @@ jobs:
         with:
           username: ${{ github.repository_owner }}
           text: "SUJAL"
+          text-color: "#fde68a"
           shape: "square"
           css: true
           output-path: "dist/gravity.svg"
