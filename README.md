@@ -103,11 +103,11 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### Top Songs
+### My Top Songs - I Love Songs
 
 <div align="center">
   <a href="https://open.spotify.com/playlist/37i9dQZEVXgAxOxwLJcAYM" title="Open Sujal's Top Songs 2026 on Spotify">
-    <img src="./assets/top-songs.svg" alt="Top Songs — Real Zone & Zero Sugar" width="100%" />
+    <img src="./assets/top-songs.svg" alt="My Top Songs - I Love Songs" width="100%" />
   </a>
 </div>
 
