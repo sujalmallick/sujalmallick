@@ -108,7 +108,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### My Top Songs - I Love Songs
+### My Top Songs — <sub><i>I love songs</i></sub>
 
 <p align="center">
   <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="./assets/song-1.svg" alt="(I Just) Died In Your Arms — Cutting Crew" width="380" /></a>
