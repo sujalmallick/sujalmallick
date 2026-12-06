@@ -117,7 +117,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="./assets/song-1.svg" alt="(I Just) Died In Your Arms — Cutting Crew" width="380" /></a>
   <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="./assets/song-2.svg" alt="We Are The People — Empire Of The Sun" width="380" /></a>
   <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="./assets/song-3.svg" alt="Homecoming — Kanye West" width="380" /></a>
-  <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="./assets/song-4.svg" alt="Loser — Tame Impala" width="380" /></a>
+  <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="./assets/song-4.svg" alt="Let It Happen — Tame Impala" width="380" /></a>
 </p>
 
 <p align="center">
