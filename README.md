@@ -5,7 +5,7 @@
 </div>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FBBF24&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Sujal+%F0%9F%91%8B;Software+Engineering+Student;AI%2C+Systems+%26+Full-Stack+Builder;Exploring+GPU+Swarms+%26+AI+Agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FBBF24&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Sujal;Software+Engineering+Student;AI%2C+Systems+%26+Full-Stack+Builder;Exploring+GPU+Swarms+%26+AI+Agents" alt="Typing SVG" />
 </h3>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/sujalmallick" title="Follow @sujalmallick on GitHub">
-    <img src="./assets/follow-btn.svg" alt="Follow on GitHub" width="216" />
+    <img src="./assets/follow-btn.svg" alt="Follow on GitHub" width="156" />
   </a>
 </p>
 
@@ -46,10 +46,10 @@ whoami:
 
 I'm a **Software Engineering student** who loves building fast systems, intelligent agents, and practical software end-to-end.
 
-- ⚡ Building GPU-accelerated simulations, AI agents, and full-stack web & mobile apps
-- 🤖 Crafting workflows & shipping faster with AI coding agents (**Claude**, **Antigravity**, **Cursor**)
-- 🧠 Exploring systems programming, deep learning, and efficient computation
-- 🛠️ Shipping real open-source projects across Python, C++, TypeScript, and Kotlin
+- Building GPU-accelerated simulations, AI agents, and full-stack web & mobile apps
+- Crafting workflows & shipping faster with AI coding agents (**Claude**, **Antigravity**, **Cursor**)
+- Exploring systems programming, deep learning, and efficient computation
+- Shipping real open-source projects across Python, C++, TypeScript, and Kotlin
 
 <br clear="right" />
 
@@ -57,7 +57,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### 🛠️ Tech Stack & Coding Agents
+### Tech Stack & Coding Agents
 
 <p align="center">
   <img src="./assets/tech-stack-labeled.svg" alt="Tech Stack Logos with Labels" width="100%" />
@@ -71,7 +71,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Stats |
 | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### 📊 GitHub Stats, Contribution Snake & Gravity
+### GitHub Stats & Contribution Snake
 
 <div align="center">
   <picture>
@@ -97,12 +97,6 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 <br />
 
 <div align="center">
-  <img src="./dist/gravity.svg" alt="GitHub Contribution Gravity" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
   <img src="https://streak-stats.demolab.com/?user=sujalmallick&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
@@ -110,12 +104,12 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-### 🤝 Let's Connect
+### Let's Connect
 
-- 🧩 **Collaboration** on AI, systems & open-source projects
-- 💡 **Internships** or research opportunities
-- 📚 **Learning** & building cool tools together
-- 🌐 **Portfolio:** [sujalmallick.me](https://sujalmallick.me)
+- **Collaboration** on AI, systems & open-source projects
+- **Internships** or research opportunities
+- **Learning** & building cool tools together
+- **Portfolio:** [sujalmallick.me](https://sujalmallick.me)
 
 > *"Building fast systems, curious AI agents, and tools people love to use."*
 
