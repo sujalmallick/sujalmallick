@@ -52,7 +52,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,kotlin,ts,js,solidity,r,html,css,react,nextjs,nodejs,flask,fastapi,pytorch,tensorflow,tailwind,vite,latex,mongodb,postgres,firebase,aws,docker,git,linux,androidstudio,vscode,postman&perline=10" alt="Tech Stack Logos" />
+  <img src="./assets/tech-stack-labeled.svg" alt="Tech Stack Logos with Labels" width="100%" />
 </p>
 
 <div align="center">
