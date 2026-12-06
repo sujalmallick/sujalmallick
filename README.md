@@ -29,9 +29,7 @@
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-<p align="center">
-  <img width="150" src="./assets/coder-mascot-dog.png" alt="Pixel Developer & Golden Puppy" />
-</p>
+<img align="right" width="165" src="./assets/coder-mascot-dog.png" alt="Pixel Developer & Golden Puppy" />
 
 ```yaml
 whoami:
@@ -47,6 +45,8 @@ whoami:
   building: "AI Agents & Dokuha"
   site: "https://sujalmallick.me"
 ```
+
+<br clear="right" />
 
 ### About Me
 
