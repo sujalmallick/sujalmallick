@@ -5,14 +5,14 @@
 </div>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FBBF24&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Sujal;Software+Engineering+Student;AI%2C+Systems+%26+Full-Stack+Builder;Exploring+GPU+Swarms+%26+AI+Agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FBBF24&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+Sujal;Software+Engineering+Student;AI%2C+Systems+%26+Full-Stack+Builder;Exploring+GPU+Swarms+%26+AI+Agents" alt="Typing SVG" />
 </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sujalmallick"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:sujalmallick123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://sujalmallick.me"><img src="https://img.shields.io/badge/Portfolio-sujalmallick.me-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=sujalmallick&style=for-the-badge&color=10b981&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sujalmallick&style=for-the-badge&color=10b981&label=Views" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -29,15 +29,22 @@
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-<img align="right" width="132" src="./assets/coder-mascot-dog.png" alt="Pixel Developer & Golden Puppy" />
+<p align="center">
+  <img width="150" src="./assets/coder-mascot-dog.png" alt="Pixel Developer & Golden Puppy" />
+</p>
 
 ```yaml
 whoami:
   name: "Sujal Mallick"
-  role: "Software Engineering Student"
-  focus: ["AI & ML", "Systems", "Full-Stack"]
-  agents: ["Claude", "Antigravity", "Cursor", "Codex"]
-  building: "AI Agents, GPU Swarms & Dokuha"
+  role: "SWE Student"
+  focus:
+    - "AI & ML"
+    - "Systems"
+    - "Full-Stack"
+  agents:
+    - "Claude • Antigravity"
+    - "Cursor • Codex"
+  building: "AI Agents & Dokuha"
   site: "https://sujalmallick.me"
 ```
 
@@ -50,8 +57,6 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 - Exploring systems programming, deep learning, and efficient computation
 - Shipping real open-source projects across Python, C++, TypeScript, and Kotlin
 
-<br clear="right" />
-
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
@@ -59,7 +64,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 ### Tech Stack & Coding Agents
 
 <p align="center">
-  <img src="./assets/tech-stack-labeled.svg" alt="Tech Stack Logos with Labels" width="100%" />
+  <img src="./assets/tech-stack-labeled.svg" alt="Tech Stack Logos with Labels" width="576" />
 </p>
 
 <p align="center">
@@ -74,10 +79,10 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 
 | Project | Description | Stats |
 | :--- | :--- | :--- |
-| [**probity-ai**](https://github.com/sujalmallick/probity-ai) | Evidence before payment: an AI agent team that investigates & verifies workflows | ![Stars](https://img.shields.io/github/stars/sujalmallick/probity-ai?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/probity-ai?style=flat-square&color=38bdf8&label=%E2%91%82) |
-| [**Dokuha**](https://github.com/sujalmallick/Dokuha-To-read-all-the-way-through) | Distraction-free Manga, Manhwa & Webnovel reader built for deep reading | ![Stars](https://img.shields.io/github/stars/sujalmallick/Dokuha-To-read-all-the-way-through?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/Dokuha-To-read-all-the-way-through?style=flat-square&color=38bdf8&label=%E2%91%82) |
-| [**swarm-cuda**](https://github.com/sujalmallick/swarm-cuda) | GPU-accelerated real-time CUDA boids / swarm simulator scaling to 100k+ boids | ![Stars](https://img.shields.io/github/stars/sujalmallick/swarm-cuda?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/swarm-cuda?style=flat-square&color=38bdf8&label=%E2%91%82) |
-| [**spotify-ai-agent**](https://github.com/sujalmallick/voice-recognition-spotify-agent) | Voice-controlled & natural-language Spotify playlist automation bot | ![Stars](https://img.shields.io/github/stars/sujalmallick/voice-recognition-spotify-agent?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/voice-recognition-spotify-agent?style=flat-square&color=38bdf8&label=%E2%91%82) |
+| [**probity-ai**](https://github.com/sujalmallick/probity-ai) | Evidence-before-payment AI agent team | ![Stars](https://img.shields.io/github/stars/sujalmallick/probity-ai?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/probity-ai?style=flat-square&color=38bdf8&label=%E2%91%82) |
+| [**Dokuha**](https://github.com/sujalmallick/Dokuha-To-read-all-the-way-through) | Distraction-free Manga & Webnovel reader | ![Stars](https://img.shields.io/github/stars/sujalmallick/Dokuha-To-read-all-the-way-through?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/Dokuha-To-read-all-the-way-through?style=flat-square&color=38bdf8&label=%E2%91%82) |
+| [**swarm-cuda**](https://github.com/sujalmallick/swarm-cuda) | GPU-accelerated CUDA boids simulator (100k+ boids) | ![Stars](https://img.shields.io/github/stars/sujalmallick/swarm-cuda?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/swarm-cuda?style=flat-square&color=38bdf8&label=%E2%91%82) |
+| [**spotify-ai-agent**](https://github.com/sujalmallick/voice-recognition-spotify-agent) | Voice-controlled Spotify playlist bot | ![Stars](https://img.shields.io/github/stars/sujalmallick/voice-recognition-spotify-agent?style=flat-square&color=f59e0b&label=%E2%98%85) ![Forks](https://img.shields.io/github/forks/sujalmallick/voice-recognition-spotify-agent?style=flat-square&color=38bdf8&label=%E2%91%82) |
 
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
@@ -105,16 +110,16 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 
 ### My Top Songs - I Love Songs
 
-<div align="center">
-  <a href="https://open.spotify.com/playlist/37i9dQZEVXgAxOxwLJcAYM" title="Open Sujal's Top Songs 2026 on Spotify">
-    <img src="./assets/top-songs.svg" alt="My Top Songs - I Love Songs" width="100%" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="./assets/song-1.svg" alt="(I Just) Died In Your Arms — Cutting Crew" width="380" /></a>
+  <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="./assets/song-2.svg" alt="We Are The People — Empire Of The Sun" width="380" /></a>
+  <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="./assets/song-3.svg" alt="Homecoming — Kanye West" width="380" /></a>
+  <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="./assets/song-4.svg" alt="Loser — Tame Impala" width="380" /></a>
+</p>
 
 <p align="center">
-  <a href="https://open.spotify.com/playlist/37i9dQZEVXgAxOxwLJcAYM"><img src="https://img.shields.io/badge/Wrapped_2026-Top_Songs-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Top Songs 2026" /></a>
-  <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="https://img.shields.io/badge/Playlist-Real_Zone-F59E0B?style=for-the-badge&logo=spotify&logoColor=white" alt="Real Zone" /></a>
-  <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="https://img.shields.io/badge/Playlist-Zero_Sugar-10B981?style=for-the-badge&logo=spotify&logoColor=white" alt="Zero Sugar" /></a>
+  <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="https://img.shields.io/badge/Spotify-Real_Zone-F59E0B?style=for-the-badge&logo=spotify&logoColor=white" alt="Real Zone" /></a>
+  <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="https://img.shields.io/badge/Spotify-Zero_Sugar-10B981?style=for-the-badge&logo=spotify&logoColor=white" alt="Zero Sugar" /></a>
 </p>
 
 <div align="center">
