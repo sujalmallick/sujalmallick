@@ -15,6 +15,12 @@
   <img src="https://komarev.com/ghpvc/?username=sujalmallick&style=for-the-badge&color=10b981&label=Profile+Views" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/sujalmallick" title="Follow @sujalmallick on GitHub">
+    <img src="./assets/follow-btn.svg" alt="Follow on GitHub" width="216" />
+  </a>
+</p>
+
 <div align="center">
   <img src="./assets/marquee-skills.svg" alt="Tech Stack Marquee" width="100%" />
 </div>
