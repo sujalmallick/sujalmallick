@@ -29,7 +29,10 @@
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-<img align="right" width="165" src="./assets/coder-mascot-dog.png" alt="Pixel Developer & Golden Puppy" />
+<picture>
+  <source media="(min-width: 640px)" srcset="./assets/coder-mascot-165.png" />
+  <img align="right" src="./assets/empty-1x1.png" alt="Pixel Developer & Golden Puppy" />
+</picture>
 
 ```yaml
 whoami:
