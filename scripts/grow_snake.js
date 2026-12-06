@@ -18,7 +18,7 @@ function extractKeyframesBody(svg, name) {
  * Post-processes Platane/snk SVG files so the snake visibly grows by +1 segment
  * every time it eats 2 colored contributions (up to maxExtraSegments).
  */
-function growSnakeInSvg(filePath, maxExtraSegments = 14) {
+function growSnakeInSvg(filePath, maxExtraSegments = 8) {
   if (!fs.existsSync(filePath)) return;
   let svg = fs.readFileSync(filePath, 'utf8');
 

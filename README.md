@@ -29,17 +29,16 @@
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
 </div>
 
-<img align="right" width="175" src="./assets/coder-mascot-dog.png" alt="Pixel Developer & Golden Puppy" />
+<img align="right" width="132" src="./assets/coder-mascot-dog.png" alt="Pixel Developer & Golden Puppy" />
 
 ```yaml
 whoami:
   name: "Sujal Mallick"
   role: "Software Engineering Student"
-  focus: ["AI & ML", "Systems", "Full-Stack Dev"]
-  coding_agents: ["Claude", "Antigravity", "Cursor", "Codex"]
-  currently_building: "AI Agents, GPU Swarms & Dokuha"
-  portfolio: "https://sujalmallick.me"
-  fun_fact: "I'd rather debug a race condition than do small talk"
+  focus: ["AI & ML", "Systems", "Full-Stack"]
+  agents: ["Claude", "Antigravity", "Cursor", "Codex"]
+  building: "AI Agents, GPU Swarms & Dokuha"
+  site: "https://sujalmallick.me"
 ```
 
 ### About Me
@@ -99,6 +98,24 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=sujalmallick&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </div>
+
+<div align="center">
+  <img src="./assets/divider-colorful.svg" alt="" width="100%" />
+</div>
+
+### Top Songs
+
+<div align="center">
+  <a href="https://open.spotify.com/playlist/37i9dQZEVXgAxOxwLJcAYM" title="Open Sujal's Top Songs 2026 on Spotify">
+    <img src="./assets/top-songs.svg" alt="Top Songs — Real Zone & Zero Sugar" width="100%" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://open.spotify.com/playlist/37i9dQZEVXgAxOxwLJcAYM"><img src="https://img.shields.io/badge/Wrapped_2026-Top_Songs-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Top Songs 2026" /></a>
+  <a href="https://open.spotify.com/playlist/1eRZh3DRtZXnFMzwfb4OZZ"><img src="https://img.shields.io/badge/Playlist-Real_Zone-F59E0B?style=for-the-badge&logo=spotify&logoColor=white" alt="Real Zone" /></a>
+  <a href="https://open.spotify.com/playlist/6naLCzcibgLPZHui8NksLM"><img src="https://img.shields.io/badge/Playlist-Zero_Sugar-10B981?style=for-the-badge&logo=spotify&logoColor=white" alt="Zero Sugar" /></a>
+</p>
 
 <div align="center">
   <img src="./assets/divider-colorful.svg" alt="" width="100%" />
