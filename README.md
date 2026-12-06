@@ -36,7 +36,7 @@ whoami:
   name: "Sujal Mallick"
   role: "Software Engineering Student"
   focus: ["AI & ML", "Systems", "Full-Stack Dev"]
-  coding_agents: ["Claude", "Antigravity", "Cursor"]
+  coding_agents: ["Claude", "Antigravity", "Cursor", "Codex"]
   currently_building: "AI Agents, GPU Swarms & Dokuha"
   portfolio: "https://sujalmallick.me"
   fun_fact: "I'd rather debug a race condition than do small talk"
@@ -47,7 +47,7 @@ whoami:
 I'm a **Software Engineering student** who loves building fast systems, intelligent agents, and practical software end-to-end.
 
 - Building GPU-accelerated simulations, AI agents, and full-stack web & mobile apps
-- Crafting workflows & shipping faster with AI coding agents (**Claude**, **Antigravity**, **Cursor**)
+- Crafting workflows & shipping faster with AI coding agents (**Claude**, **Antigravity**, **Cursor**, **Codex**)
 - Exploring systems programming, deep learning, and efficient computation
 - Shipping real open-source projects across Python, C++, TypeScript, and Kotlin
 
@@ -64,7 +64,7 @@ I'm a **Software Engineering student** who loves building fast systems, intellig
 </p>
 
 <p align="center">
-  <img src="./assets/coding-agents-labeled.svg" alt="Coding Agents: Claude, Antigravity, Cursor" width="330" />
+  <img src="./assets/coding-agents-labeled.svg" alt="Coding Agents: Claude, Antigravity, Cursor, Codex" width="440" />
 </p>
 
 <div align="center">
